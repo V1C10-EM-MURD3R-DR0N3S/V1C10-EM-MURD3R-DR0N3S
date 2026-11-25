@@ -9,7 +9,7 @@ atabook :D
 
 
 <details>
-  <summary>𝓘𝓝𝓕𝓞</summary>
+  <summary>INFO</summary>
 
   Hello, my name is lorena, oliver or lenacey!!!
 
@@ -42,7 +42,7 @@ more!
 </details>
 
 <details>
-  <summary>𝔽𝕀ℂ𝕋𝕀𝕆ℕ𝕂𝕀ℕ𝕊</summary>
+  <summary>FICTIONKINS</summary>
   
 - Rouxls Kaard
 
@@ -73,7 +73,7 @@ more!
 
 
 <details>
-  <summary>ᖴᗩᑎᗪOᗰᔕ</summary>
+  <summary>FANDOMS</summary>
 
   - DELTARUNE
   - UNDERTALE
@@ -104,7 +104,7 @@ more!
 <img width="120" height="142" alt="images" src="https://github.com/user-attachments/assets/35f1afa3-42d0-4210-aa3b-fc0092ab77b5" />
 
 <details>
-  <summary>𝘚𝘱𝘦𝘤𝘪𝘢𝘭 𝘛𝘩𝘢𝘯𝘬𝘴</summary>
+  <summary>SPECIAL THANKS</summary>
 
 <!DOCTYPE html>
 <a href="https://github.com/Verycute0pupp">
