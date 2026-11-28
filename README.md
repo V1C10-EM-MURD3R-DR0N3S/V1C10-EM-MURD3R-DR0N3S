@@ -142,7 +142,13 @@ menção honrosa ao grandioso
 </details>
 
 <details>
-  <summary>random thing just to joke lol</summary>
+  <summary>random thing just to joke lol(It's in portuguese)</summary>
+
+<img width="130" height="150" alt="Screenshot_20261128-195841~2" src="https://github.com/user-attachments/assets/c2588f26-ad92-4870-b335-9e1f70ca9230" />
+<img width="130" height="150 alt="7 Sem Título_20261128200506" src="https://github.com/user-attachments/assets/1f68dba9-028e-4c5c-bad7-a0a15d3f6896" />
+<img width="130" height="150" alt="Screenshot_20261128-195944~2" src="https://github.com/user-attachments/assets/34217705-a6e4-455c-9071-a3bc22e1511b" />
+<img width="130" height="150" alt="Screenshot_20261128-195956~2" src="https://github.com/user-attachments/assets/c87e48a8-7dd0-4392-b224-874d86bf4e00" />
+
 
   PARA, SE NAO QUEM VAI EXPLODIR 
   <a href=https://github.com/Nick383-hi>
