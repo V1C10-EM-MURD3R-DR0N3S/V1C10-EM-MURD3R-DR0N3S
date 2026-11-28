@@ -68,6 +68,11 @@ more!
 
 <img width="120" height="167" alt="download" src="https://github.com/user-attachments/assets/6ff8267a-00e4-4181-a699-6588d4e32b86" />
 
+- Infected
+
+ <img width="120" height="167" alt="images" src="https://github.com/user-attachments/assets/0cc3a45a-00a2-4868-9b51-e559e7a71396" />
+
+
   
 </details>
 
@@ -97,11 +102,10 @@ more!
   - GORILLAZ
   - PHANTOM SIITA
   - ENA
+  - REGRETEVATOR
 
 (adding more when i remember)
 </details>
-
-<img width="120" height="142" alt="images" src="https://github.com/user-attachments/assets/35f1afa3-42d0-4210-aa3b-fc0092ab77b5" />
 
 <details>
   <summary>SPECIAL THANKS</summary>
