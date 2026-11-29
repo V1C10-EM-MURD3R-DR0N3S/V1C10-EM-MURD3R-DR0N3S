@@ -103,6 +103,7 @@ more!
   - PHANTOM SIITA
   - ENA
   - REGRETEVATOR
+  - PUELLA MAGI MADOKA MAGICA
 
 (adding more when i remember)
 </details>
