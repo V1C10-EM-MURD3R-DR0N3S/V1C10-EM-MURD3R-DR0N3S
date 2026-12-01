@@ -105,6 +105,7 @@ more!
   - REGRETEVATOR
   - PUELLA MAGI MADOKA MAGICA
   - SAILOR MOON
+  - ALIEN STAGE
 
 (adding more when i remember)
 </details>
