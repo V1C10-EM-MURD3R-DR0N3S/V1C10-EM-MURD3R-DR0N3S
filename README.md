@@ -104,6 +104,7 @@ more!
   - ENA
   - REGRETEVATOR
   - PUELLA MAGI MADOKA MAGICA
+  - SAILOR MOON
 
 (adding more when i remember)
 </details>
