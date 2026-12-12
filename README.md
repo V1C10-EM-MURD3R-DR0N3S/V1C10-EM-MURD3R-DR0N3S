@@ -11,12 +11,11 @@ atabook :D
 <details>
   <summary>INFO</summary>
 
-  Hello, my name is lorena, oliver or lenacey!!!
+  Hello, my name is oliver or lenacey!!!
 
 im a brazillian pony towner!! olá amigos😱😱😱🔥🔥🤣🤣🤣🤣💔💔🤣🤣💔💔🤩🤩🥶
   
-  Im lesbian and genderfluid(prob enby too but whatev)
-
+ transmasc(ig):grin: and i go by he/they
   I love all my coolio friends, mwa to them
 
 heres
