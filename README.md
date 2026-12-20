@@ -11,7 +11,7 @@ atabook :D
 <details>
   <summary>INFO</summary>
 
-  Hello, my name is oliver or lenacey!!!
+  Hello, my name is oliver/mike or lenacey!!!
 
 im a brazillian pony towner!! olá amigos😱😱😱🔥🔥🤣🤣🤣🤣💔💔🤣🤣💔💔🤩🤩🥶
   
